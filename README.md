@@ -1,50 +1,44 @@
-# Assystente Pessoal — Distribuição e Gerenciador de Versões
+# Assystente Pessoal
 
-Repositório oficial de distribuição de instaladores e controle de versões do **Assystente Pessoal** (`v1.0.0`).
+Seu assistente pessoal com Inteligência Artificial rodando diretamente no seu computador.
 
-## Download da versão atual (1.0.0)
+## Para que serve
 
-- **Windows (x64):** [AssystentePessoal-Setup-1.0.0.exe](https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.0.0.exe)
-- **Versão atual:** `1.0.0` (build `1`)
-- **Data de lançamento:** `2026-12-26`
-- **SHA-256:** `0257e6ff10b2d9012f9a0aa9a60a8959b5eb468a45c04dae9669484bd648c82e`
+O **Assystente Pessoal** reúne em um único aplicativo para Windows tudo o que você precisa para conversar com IA e agilizar tarefas do dia a dia:
 
-### Novidades da versão 1.0.0
-- Versão inicial do Assystente Pessoal com IA local e na nuvem.
-- Suporte a contextos pessoais, voz offline e avatar 3D flutuante.
+- **Conversas naturais com IA:** tire dúvidas, escreva textos, organize ideias e planeje sua rotina.
+- **Contextos pessoais:** salve anotações, documentos e informações importantes para que o assistente responda com base no seu próprio contexto.
+- **Interação por voz:** converse pelo microfone e ouça respostas em voz alta, inclusive offline.
+- **Apoio prático no computador:** consulte informações da máquina, pesquise na internet e automatize tarefas sempre sob o seu controle.
 
----
+## Uso local e privacidade
 
-## Estrutura do repositório
+O aplicativo foi feito com foco em **execução local**:
 
-```text
-assystente/
-├── dist/
-│   └── AssystentePessoal-Setup-1.0.0.exe   # Instalador oficial para Windows
-├── versions/
-│   ├── latest.json                         # Manifesto consumido automaticamente pelo app
-│   ├── publish_release.ps1                 # Script para registrar novas versões no manifesto
-│   └── README.md                           # Documentação detalhada do gerenciador de versões
-└── README.md
-```
+- Após baixar um modelo na primeira configuração, você pode conversar **100% offline**, sem depender de internet.
+- Suas conversas, contextos pessoais e preferências ficam salvos **no seu próprio computador**.
+- Se desejar, você também pode conectar serviços na nuvem opcionalmente dentro da aba **Modelos**.
 
-## Como o aplicativo detecta atualizações
+## Telas do aplicativo
 
-O aplicativo **Assystente Pessoal** consulta automaticamente o manifesto publicado neste repositório:
+### Chat com IA local
+![Tela de Chat do Assystente Pessoal](screenshots/01_chat.png)
 
-```text
-https://raw.githubusercontent.com/arielsardinha/assystente/main/versions/latest.json
-```
+### Meus Contextos
+![Tela de Contextos Pessoais](screenshots/02_contextos.png)
 
-Quando uma versão mais recente é publicada em `versions/latest.json`, o usuário recebe o aviso diretamente no aplicativo e pode escolher entre **Baixar e atualizar** (com validação de integridade SHA-256) ou **Baixar pelo navegador**.
+### Modelos e Dispositivo
+![Tela de Modelos e Dispositivo](screenshots/03_modelos.png)
 
-## Como publicar uma nova versão neste repositório
+### Configurações e Controle de Acesso
+![Tela de Configurações](screenshots/04_configuracoes.png)
 
-1. Copie o novo instalador compilado para `dist\AssystentePessoal-Setup-X.Y.Z.exe`.
-2. Execute o script do gerenciador de versões:
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File versions\publish_release.ps1 `
-     -Version "1.1.0" `
-     -Notes @("Melhorias de desempenho", "Correções de estabilidade")
-   ```
-3. Faça `git add .`, `git commit -m "release: v1.1.0"` e `git push origin main`.
+## Como baixar e instalar (Windows)
+
+**Versão atual:** `1.0.0` (Windows 64-bit)
+
+1. Faça o download do instalador oficial:
+   - [**Baixar Assystente Pessoal 1.0.0 (Windows x64)**](https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.0.0.exe)
+2. Execute o arquivo `AssystentePessoal-Setup-1.0.0.exe` e siga as instruções na tela.
+3. Abra o **Assystente Pessoal** pelo Menu Iniciar ou pelo atalho na Área de Trabalho.
+4. Quando sair uma nova versão, o próprio aplicativo avisará para você atualizar com um clique.

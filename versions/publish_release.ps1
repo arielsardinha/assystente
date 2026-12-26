@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
 Atualiza versions\latest.json neste repositório de distribuição a partir do instalador em dist\.
 
