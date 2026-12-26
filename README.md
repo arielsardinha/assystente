@@ -2,6 +2,16 @@
 
 Seu assistente pessoal com Inteligência Artificial rodando diretamente no seu computador.
 
+## Como baixar e instalar (Windows)
+
+**Versão atual:** `1.1.0` (Windows 64-bit)
+
+1. Faça o download do instalador oficial:
+   - [**Baixar Assystente Pessoal 1.1.0 (Windows x64)**](https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.1.0.exe)
+2. Execute o arquivo `AssystentePessoal-Setup-1.1.0.exe` e siga as instruções na tela.
+3. Abra o **Assystente Pessoal** pelo Menu Iniciar ou pelo atalho na Área de Trabalho.
+4. Quando sair uma nova versão, o próprio aplicativo avisará para você atualizar com um clique.
+
 ## Para que serve
 
 O **Assystente Pessoal** reúne em um único aplicativo para Windows tudo o que você precisa para conversar com IA e agilizar tarefas do dia a dia:
@@ -32,13 +42,3 @@ O aplicativo foi feito com foco em **execução local**:
 
 ### Configurações e Controle de Acesso
 ![Tela de Configurações](screenshots/04_configuracoes.png)
-
-## Como baixar e instalar (Windows)
-
-**Versão atual:** `1.0.0` (Windows 64-bit)
-
-1. Faça o download do instalador oficial:
-   - [**Baixar Assystente Pessoal 1.0.0 (Windows x64)**](https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.0.0.exe)
-2. Execute o arquivo `AssystentePessoal-Setup-1.0.0.exe` e siga as instruções na tela.
-3. Abra o **Assystente Pessoal** pelo Menu Iniciar ou pelo atalho na Área de Trabalho.
-4. Quando sair uma nova versão, o próprio aplicativo avisará para você atualizar com um clique.
