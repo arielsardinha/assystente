@@ -4,11 +4,11 @@ Seu assistente pessoal com Inteligência Artificial rodando diretamente no seu c
 
 ## Como baixar e instalar (Windows)
 
-**Versão atual:** `1.1.0` (Windows 64-bit)
+**Versão atual:** `1.1.1` (Windows 64-bit)
 
 1. Faça o download do instalador oficial:
-   - [**Baixar Assystente Pessoal 1.1.0 (Windows x64)**](https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.1.0.exe)
-2. Execute o arquivo `AssystentePessoal-Setup-1.1.0.exe` e siga as instruções na tela.
+   - [**Baixar Assystente Pessoal 1.1.1 (Windows x64)**](https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.1.1.exe)
+2. Execute o arquivo `AssystentePessoal-Setup-1.1.1.exe` e siga as instruções na tela.
 3. Abra o **Assystente Pessoal** pelo Menu Iniciar ou pelo atalho na Área de Trabalho.
 4. Quando sair uma nova versão, o próprio aplicativo avisará para você atualizar com um clique.
 

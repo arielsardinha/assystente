@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "appName": "Assystente Pessoal",
-  "version": "1.1.0",
-  "buildNumber": 2,
-  "releasedAt": "2026-12-26",
+  "version": "1.1.1",
+  "buildNumber": 3,
+  "releasedAt": "2026-12-28",
   "mandatory": false,
   "releaseNotes": [
-    "Suporte a integrações externas diretamente nas Configurações, com controle de permissões.",
-    "Possibilidade de adicionar, testar e importar configurações de integrações externas."
+    "Abertura aprimorada de programas, aplicativos e jogos instalados no computador pelo assistente.",
+    "Melhorias na inicialização automática com o Windows nas Configurações e no instalador."
   ],
   "releasePageUrl": "https://github.com/arielsardinha/assystente",
-  "downloadUrl": "https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.1.0.exe",
+  "downloadUrl": "https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.1.1.exe",
   "platforms": {
     "windows": {
-      "downloadUrl": "https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.1.0.exe",
-      "fileName": "AssystentePessoal-Setup-1.1.0.exe",
-      "sizeBytes": 13414563,
-      "sha256": "41bb12191cc63b4aff8b3671be952a073e3dcb2e3a687dc4cec469a158d00db8"
+      "downloadUrl": "https://github.com/arielsardinha/assystente/raw/main/dist/AssystentePessoal-Setup-1.1.1.exe",
+      "fileName": "AssystentePessoal-Setup-1.1.1.exe",
+      "sizeBytes": 13489847,
+      "sha256": "30a2af769a010c1f95ee29e4c1488bcfefeeb86b313ec44c51d38e16f799d6b7"
     }
   }
 }
